@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Moda Flash</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bangers&family=Fredoka:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="icon"  href="AdobeFlash logo verde.ico" type="image/x-icon"  >
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Fredoka', sans-serif;
+      background: rgba(120, 21, 202, 0.95);
+      color: #000000;
+      overflow-x: hidden;
+    }
+
+    /* ... (Mantenemos tus estilos anteriores igual) ... */
+
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      z-index: 999;
+      background: rgba(120, 21, 202, 0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 4px solid #000;
+      padding: 1rem 4rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .logo {
+      font-family: 'Bangers', cursive;
+      font-size: 2rem;
+      letter-spacing: 2px;
+      color: #dbb313;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      gap: 2rem;
+    }
+
+    nav a {
+      text-decoration: none;
+      color: #dbb313;
+      font-weight: 600;
+      transition: 0.3s ease;
+    }
+
+    nav a:hover {
+      color: #05c71f;
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 8rem 5rem 4rem;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      width: 100%;
+      max-width: 1300px;
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 4rem;
+      align-items: center;
+      z-index: 1;
+    }
+
+    .hero-text h1 {
+      font-family: 'Bangers', cursive;
+      font-size: clamp(4rem, 9vw, 8rem);
+      line-height: 0.95;
+      color: #dbb313;
+      text-transform: uppercase;
+      margin-bottom: 1rem;
+      text-shadow: 5px 5px 0px #000;
+    }
+
+    .hero-text p {
+      font-size: 1.2rem;
+      line-height: 1.8;
+      max-width: 600px;
+      margin-bottom: 2rem;
+      color: white;
+    }
+
+    .hero-buttons {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      padding: 1rem 2rem;
+      border-radius: 14px;
+      text-decoration: none;
+      font-weight: 700;
+      border: 3px solid #000;
+      transition: 0.25s ease;
+      display: inline-block;
+    }
+
+    .btn-primary {
+      background: #dbb313;
+      color: white;
+    }
+
+    .btn-secondary {
+      background: white;
+      color: black;
+    }
+
+    /* CAMBIO AQUÍ: Estilo para el botón de descarga */
+    .btn-download {
+      background: #05c71f;
+      color: white;
+    }
+
+    .btn:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 10px 0 #000;
+    }
+
+    .image-collage {
+      position: relative;
+      height: 550px;
+    }
+
+    .img-flash {
+      position: absolute;
+      border: 4px solid #000;
+      background: white;
+      box-shadow: 12px 12px 0px #000;
+      border-radius: 20px;
+      transition: 0.3s ease;
+    }
+
+    .img-bad-ice-cream { top: 0; left: 10%; transform: rotate(-10deg); width: 200px; }
+    .img-electricman { top: 15%; right: 5%; transform: rotate(8deg); width: 220px; }
+    .img-garfield { bottom: 10%; left: 0; transform: rotate(-5deg); width: 240px; }
+    .img-mankey-fu { bottom: 5%; right: 15%; transform: rotate(12deg); width: 180px; }
+
+    /* ... (Mantenemos el resto de tu CSS anterior) ... */
+    section { padding: 7rem 5rem; }
+    .section-title { font-family: 'Bangers', cursive; font-size: clamp(2.5rem, 5vw, 5rem); color: #dbb313; text-transform: uppercase; margin-bottom: 2rem; }
+    .section-subtitle { color: white; margin-bottom: 4rem; }
+    .history-card { background: white; padding: 2rem; border: 4px solid #000; border-radius: 25px; box-shadow: 12px 12px 0 #000; }
+    footer { background: #320458; color: white; text-align: center; padding: 4rem 2rem; }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="logo">MODA FLASH</div>
+    <ul>
+      <li><a href="#inicio">Inicio</a></li>
+      <li><a href="#historia">Historia</a></li>
+      <li><a href="#diseno">Diseño Visual</a></li>
+      <li><a href="#legado">Legado</a></li>
+    </ul>
+  </nav>
+
+  <section class="hero" id="inicio">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Moda<br>Flash</h1>
+        <p>
+          Una revista digital inspirada en la estética retro de Friv y la cultura de los juegos Flash.
+          Explora la historia, el diseño visual y el legado de una de las plataformas más recordadas del internet.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#historia" class="btn btn-primary">Explorar Revista</a>
+          <a href="REVISTA FINAAAALLL.pdf" download="Revista_Moda_Flash.pdf" class="btn btn-download">Descargar PDF</a>
+          <a href="#legado" class="btn btn-secondary">Ver Legado</a>
+        </div>
+      </div>
+
+      <div class="image-collage">
+        <img src="Bad ice Cream 3 (1).png" alt="Bad ice Cream" class="img-flash img-bad-ice-cream">
+        <img src="Electricman (1).png" alt="Electricman" class="img-flash img-electricman">
+        <img src="garfield SCARY SCAVENGER (1).png" alt="Garfield" class="img-flash img-garfield">
+        <img src="MANKEY FU_.png" alt="Mankey Fu" class="img-flash img-mankey-fu">
+      </div>
+    </div>
+  </section>
+
+  <section class="history" id="historia">
+    <h2 class="section-title">Historia de Friv</h2>
+    <div class="history-grid">
+      <div class="history-card">
+        <h3>Menú de Cuadritos</h3>
+        <p>Uno de los elementos más recordados de Friv era su pantalla principal: una cuadrícula repleta de íconos coloridos.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <h2>MODA FLASH</h2>
+    <p>“No eran solo juegos… eran un estilo de vida.”</p>
+  </footer>
+
+</body>
+</html>
